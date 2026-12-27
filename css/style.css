@@ -704,3 +704,8 @@ html:is([lang="en"], [lang="ru"]) :is(#payment, #fees) .whatsapp::after {
         height: clamp(35px, 11vw, 44px);
     }
 }
+@media (min-width: 1001px) {
+    html[lang="he"] #gallery .gallery-album {
+        translate: 45px 0;
+    }
+}
